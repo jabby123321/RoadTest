@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://d0c7si6k8md1i"]
+
+[ext_resource type="Script" uid="uid://bp1kyfaknol21" path="res://addons/GraphMap2DVertex/vertex.gd" id="1_2atia"]
+
+[node name="TestScene" type="Node2D"]
+
+[node name="Vertex" type="Marker2D" parent="." node_paths=PackedStringArray("Neighbours")]
+position = Vector2(3, -3)
+script = ExtResource("1_2atia")
+Neighbours = [NodePath("../@Marker2D@24039")]
+metadata/_custom_type_script = "uid://bp1kyfaknol21"
